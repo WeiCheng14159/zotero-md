@@ -5,7 +5,7 @@
 [![CI](https://github.com/WeiCheng14159/zotero-md/actions/workflows/ci.yml/badge.svg)](https://github.com/WeiCheng14159/zotero-md/actions/workflows/ci.yml)
 [![Release](https://github.com/WeiCheng14159/zotero-md/actions/workflows/release.yml/badge.svg)](https://github.com/WeiCheng14159/zotero-md/releases)
 
-AutoMD is a [Zotero 7](https://www.zotero.org) plugin that automatically converts PDF attachments into Markdown files using Python. It is designed for LLM workflows, note-taking pipelines (Obsidian, Logseq, etc.), and any use case where you need machine-readable text from your research papers.
+AutoMD is a [Zotero](https://www.zotero.org) 7–10 plugin that automatically converts PDF attachments into Markdown files using Python. It is designed for LLM workflows, note-taking pipelines (Obsidian, Logseq, etc.), and any use case where you need machine-readable text from your research papers. Zotero 10.0.3 is verified.
 
 ## Features
 
@@ -21,7 +21,7 @@ AutoMD is a [Zotero 7](https://www.zotero.org) plugin that automatically convert
 
 ## Requirements
 
-- Zotero 7
+- Zotero 7–10 (verified with 10.0.3)
 - Python 3 with at least one of the following installed:
   ```sh
   pip install docling        # default engine
